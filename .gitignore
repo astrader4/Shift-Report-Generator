@@ -1,0 +1,4 @@
+__pycache__/
+shift_report_*.txt
+
+# sample_output.txt is intentionally tracked as a portfolio example

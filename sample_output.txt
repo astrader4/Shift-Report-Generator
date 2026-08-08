@@ -1,0 +1,22 @@
+==================================================
+ SECURITY SHIFT REPORT
+ Generated: 2026-08-08 18:41 UTC
+ Source: failed_logins_normalized.csv
+==================================================
+
+SUMMARY
+  Total failed login events: 13
+
+BREAKDOWN BY HOST
+  AkanesPC: 13
+
+BREAKDOWN BY ORIGIN
+  LOCAL: 13
+
+TOP OFFENDERS (>= 5 events)
+  [FLAG] IP 127.0.0.1 - 13 events
+  [FLAG] Host AkanesPC - 13 events
+
+BREAKDOWN BY FAILURE REASON
+  Unknown user name or bad password: 13
+==================================================
